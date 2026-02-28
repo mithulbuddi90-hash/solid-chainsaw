@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays in JS</title>
+</head>
+<body>
+    <p id="array"></p>
+    <p id="join"></p>
+    <p id="pop1"></p>
+    <p id="pop2"></p>
+    <script>
+        var fruits =["Banana", "Orange", "Apple", "Mango"];
+        document.getElementById ("array").innerHTML = fruits;
+        document.getElementById("join").innerHTML = fruits.join(",");
+        fruits.pop();
+        document.getElementById("pop1").innerHTML = fruits
+        fruits.pop();
+        document.getElementById("pop2").innerHTML = fruits
+
+    </script>
+    
+</body>
+</html>
